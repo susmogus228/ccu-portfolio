@@ -1,0 +1,139 @@
+.cc-admin .directory {min-width:0;overflow-wrap:anywhere}
+.cc-admin .dir-tabs {display:flex;gap:24px;align-items:center;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.cc-admin .dir-tabs button {border-bottom:3px solid transparent;padding:11px 0;font-weight:500;color:var(--ca-plain)}
+.cc-admin .dir-tabs button[aria-pressed=true] {border-color:var(--accent);color:var(--red)}
+.cc-admin .dir-tabs button:hover {color:var(--red)}
+.cc-admin .dir-tabs span {font-size:14px}
+
+.cc-admin :is(.directory,.dir-credentials,#dir-editor) :is(select,button) {cursor:pointer}
+.cc-admin :is(.directory,.dir-credentials,#dir-editor) button:focus-visible {outline:3px solid #4483bb;outline-offset:2px}
+.cc-admin .directory .title {margin-bottom:9px;align-items:center}
+.cc-admin .directory .title h1 {margin:0}
+.cc-admin .directory .title .btn {white-space:normal}
+.cc-admin .directory .dir-panel {padding:24px 28px 10px}
+.cc-admin .dir-filters {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,.7fr);gap:14px}
+.cc-admin .dir-find {position:relative;min-width:0}
+.cc-admin .dir-find svg {position:absolute;top:50%;left:14px;transform:translateY(-50%);color:var(--dim);pointer-events:none}
+.cc-admin .dir-find .input {padding-left:42px;appearance:none}
+.cc-admin .dir-find .input::placeholder {color:var(--dim);opacity:1}
+.cc-admin .dir-filters .input {font-size:15px;height:46px}
+.cc-admin :is(.directory,#dir-editor) select.input {padding-right:26px;text-overflow:ellipsis}
+.cc-admin .dir-summary,.cc-admin .dir-pages {display:flex;gap:12px;align-items:center;justify-content:space-between}
+.cc-admin .dir-summary {margin:9px 0 15px;min-height:36px}
+.cc-admin .dir-summary .ca-link {min-height:34px;padding-inline:0}
+.cc-admin .dir-summary small {font-size:15px}
+.cc-admin .dir-summary b {color:var(--ink)}
+.cc-admin .dir-grid {--grid:minmax(0,1fr) minmax(75px,.55fr) minmax(0,1.25fr) 39px}
+.cc-admin .dir-grid.dir-classes {--grid:minmax(0,.9fr) minmax(0,1.45fr) minmax(156px,.72fr)}
+.cc-admin .dir-grid ul {list-style:none;padding:0;margin:0}
+.cc-admin :is(.dir-head,.dir-record,.dir-members,.dir-edit) {display:flex;gap:8px;align-items:center}
+.cc-admin .dir-head,.cc-admin .dir-record {display:grid;grid-template-columns:var(--grid);justify-items:start;column-gap:18px}
+.cc-admin .dir-head {padding:11px 57px 11px 0;border-top:1px solid var(--line);font-size:14px;color:var(--dim);font-weight:500}
+.cc-admin .dir-row {display:grid;grid-template-columns:minmax(0,1fr) 39px;align-items:center;gap:18px;border-top:1px solid var(--line)}
+.cc-admin .dir-record {width:100%;text-align:left;min-height:85px;padding:16px 0;overflow-wrap:anywhere;font-size:16px;line-height:1.28;color:inherit}
+.cc-admin .dir-record > span {min-width:0;max-width:100%}
+.cc-admin .dir-record small {display:block;margin-top:5px;color:var(--dim);font-size:14px}
+.cc-admin .dir-record .dir-name b {font-size:17px;font-weight:600}
+.cc-admin .dir-major {color:var(--ca-plain)}
+.cc-admin .dir-members {color:var(--red);font-size:15px;font-weight:500;gap:6px}
+.cc-admin .dir-members b {font-feature-settings:"tnum";}
+.cc-admin .dir-edit {padding:10px 11px;border-radius:6px}
+.cc-admin .dir-edit span {display:none}
+.cc-admin .dir-record:hover .dir-name b {color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.cc-admin .dir-record:hover .dir-edit {color:var(--red);background:var(--soft)}
+.cc-admin .dir-pages {justify-content:center;gap:20px;border-top:1px solid var(--line);padding-top:10px}
+.cc-admin .dir-pages .ca-icon[disabled] {opacity:.4;cursor:default}
+.cc-admin .dir-empty {padding:25px 0 28px;border-top:1px solid var(--line)}
+.cc-admin .dir-empty h2 {font-size:21px}
+.cc-admin .dir-empty p {margin:8px 0 3px;color:var(--ca-plain)}
+.cc-admin .dir-empty button {padding:0}
+.cc-admin :is(#dir-editor,.dir-credentials) {overflow-wrap:anywhere}
+.cc-admin .dir-guidance {display:block;margin:-10px 0 20px;line-height:1.45}
+.cc-admin .dir-note,.cc-admin .dir-credentials p {color:var(--ca-plain);font-size:15px;margin-bottom:20px}
+.cc-admin .dir-credentials .dir-identity {color:var(--ink);font-size:19px;font-weight:600;margin-bottom:8px}
+.cc-admin #dir-new-group {padding:0;margin:-11px 0 14px;min-height:36px;display:flex}
+.cc-admin .dir-assigned {padding:16px 18px;border-radius:7px;background:var(--paper);margin:0 0 20px;line-height:1.32}
+.cc-admin .dir-assigned small,.cc-admin .dir-assigned b {display:block;margin-bottom:4px}
+.cc-admin .dir-assigned div,.cc-admin .dir-option-preview {font-size:14px;color:var(--dim)}
+.cc-admin .dir-option-preview {margin:-10px 0 19px}
+.cc-admin #dir-reset {padding:0;margin:-4px 0 12px}
+.cc-admin #dir-code {font-size:20px;font-weight:600;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.cc-admin .dir-copy-note {margin:0 0 15px;color:var(--ca-plain)}
+.cc-admin #dir-copy-text {margin-bottom:12px}
+.cc-admin #dir-editor select[disabled] {cursor:default;color:var(--dim)}
+@media(max-width:1230px) {
+  .cc-admin .directory .dir-panel {padding:20px 22px 8px}
+  .cc-admin .dir-filters {gap:10px}
+  .cc-admin .dir-filters .input {padding-inline-end:9px}
+  .cc-admin .dir-head,.cc-admin .dir-record,.cc-admin .dir-row {column-gap:10px}
+  .cc-admin .dir-head {padding-right:49px}
+}
+@media(max-width:870px) {
+  .cc-admin .dir-filters {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+  .cc-admin .dir-find {grid-column:1/-1}
+}
+@media(max-width:745px) {
+  .cc-admin .directory .title {flex-direction:row;gap:10px;align-items:center;margin:0 0 8px}
+  .cc-admin .directory .title h1 {font-size:26px}
+  .cc-admin .directory .title .btn {width:auto;max-width:50%;padding:11px 13px;font-size:15px;gap:6px;flex-shrink:1}
+  .cc-admin .dir-tabs {margin-bottom:14px}
+  .cc-admin .directory .dir-panel {padding:16px 16px 4px}
+  .cc-admin .dir-grid .dir-head {display:none}
+  .cc-admin .dir-summary {margin:7px 0}
+  .cc-admin .dir-grid .dir-row {column-gap:2px;align-items:start;position:relative}
+  .cc-admin .dir-grid .dir-row>.ca-icon {margin-top:8px}
+  .cc-admin .dir-grid .dir-record {grid-template-columns:minmax(0,1fr) auto;gap:11px;align-items:start}
+  .cc-admin .dir-edit {padding:3px 11px}
+  .cc-admin .dir-grid .dir-record .dir-name {grid-column:1;grid-row:1}
+  .cc-admin .dir-grid .dir-record .dir-edit {grid-column:2;grid-row:1}
+  .cc-admin .dir-grid .dir-record .dir-meta {grid-column:1/-1;grid-row:2;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .cc-admin .dir-grid .dir-record .dir-meta small {margin:0}
+  .cc-admin .dir-grid .dir-record .dir-major {grid-column:1/-1;font-size:15px}
+  .cc-admin .dir-grid .dir-record .dir-members {grid-column:1/-1}
+  .cc-admin .dir-classes .dir-record .dir-name {grid-column:1/-1}
+}
+@media(max-width:540px) {
+  .cc-admin .directory .title {display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+  .cc-admin .directory .title .btn {width:100%;max-width:none}
+  .cc-admin .directory .dir-tabs {gap:22px;font-size:15px}
+  .cc-admin .dir-filters {grid-template-columns:minmax(0,1fr)}
+  .cc-admin .dir-filters .input {height:44px}
+  .cc-admin .dir-summary .ca-link,.cc-admin .dir-summary small {font-size:14px}
+  .cc-admin .dir-record small {margin-top:3px}
+  .cc-admin .dir-grid .dir-record {gap:8px}
+  .cc-admin .dir-tabs button {gap:5px}
+  .cc-admin .dir-record .dir-name b {font-size:16px}
+  .cc-admin .dir-grid .dir-record .dir-meta b {font-size:15px}
+}
+@media(max-width:390px) {
+  .cc-admin .directory .dir-tabs {gap:14px}
+  .cc-admin .directory .dir-panel {padding-inline:13px}
+  .cc-admin .dir-grid .dir-row .ca-icon {width:36px;min-width:36px}
+  .cc-admin .dir-edit {padding-inline:8px}
+}
+.cc-admin .drawer:has(#dir-editor,.dir-credentials) .drawerhead .ca-icon {margin-right:0}
+
+/* Destructive account actions stay separate from the ordinary save action. */
+.cc-admin .dir-account-actions {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin:-4px 0 16px}
+.cc-admin .dir-account-actions #dir-reset {margin:0;min-height:44px}
+.cc-admin #dir-delete {display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:500;font-size:15px;color:var(--red);border:1px solid var(--ca-border);border-radius:6px;padding:8px 12px}
+.cc-admin #dir-delete:hover {background:var(--soft);border-color:currentColor}
+.cc-admin #dir-delete-form {overflow-wrap:anywhere}
+.cc-admin #dir-delete-person {background:var(--paper);border-radius:7px;padding:16px 18px;line-height:1.35}
+.cc-admin #dir-delete-person strong {display:block;margin-bottom:4px;font-size:19px}
+.cc-admin #dir-delete-person bdi {font-size:16px;color:var(--ca-plain);user-select:all}
+.cc-admin #dir-delete-warning {margin:22px 0 24px;color:var(--ca-plain);line-height:1.45}
+.cc-admin #dir-delete-warning p {margin:0}
+.cc-admin #dir-delete-warning p:first-child {display:flex;gap:9px;align-items:flex-start;margin-bottom:8px;color:var(--red)}
+.cc-admin #dir-delete-warning .ic {flex-shrink:0;margin-top:2px}
+.cc-admin #dir-delete-mismatch:not([hidden]) {display:block;margin-top:7px;color:var(--red)}
+.cc-admin #dir-delete-login[aria-invalid=true] {border-color:var(--red)}
+.cc-admin #dir-delete-form button:focus-visible {outline:3px solid #4483bb;outline-offset:2px}
+.cc-admin #dir-delete-confirm:disabled {background:var(--paper);color:var(--dim);border:1px solid var(--line);cursor:not-allowed}
+.cc-admin .drawer:has(#dir-delete-form) .drawerhead .ca-icon {margin-right:0}
+@media(max-width:430px) {
+  .cc-admin #dir-delete-form .save {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px}
+  .cc-admin #dir-delete-form .save button {padding-inline:7px}
+  .cc-admin .dir-account-actions {gap:5px 10px}
+  .cc-admin #dir-delete {padding-inline:9px}
+}

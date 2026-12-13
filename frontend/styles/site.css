@@ -1,0 +1,124 @@
+
+/* Base tokens, layout, profile and editor match the signed-off design. */
+a{color:inherit;text-decoration:none}
+[role=button]{cursor:pointer}
+[role=button]:focus-visible, a:focus-visible{outline:3px solid #2872ad;outline-offset:3px}
+a.meta:hover, .nav span:hover,footer span[role=button]:hover,.return:hover,.top [role=button]:hover{text-decoration:underline;text-underline-offset:4px}
+.lang.switched b{border:0;font-weight:400;padding:0}
+.lang.switched .chosen{font-weight:600;padding:2px 0 0;border-bottom:2px solid #fe886d}
+[data-entry]{overflow-wrap:anywhere;transition:border-color 160ms ease,background 160ms ease}
+[data-entry]:hover{border-color:#cd9589}
+[data-entry]:hover>.dd b,[data-entry]:hover>.dd h3,.win:hover,.below b:hover{text-decoration:underline;text-underline-offset:3px}
+[data-entry] img,.detailArt img{display:block;width:100%;max-height:540px;object-fit:cover}
+.showcase .pic img,.other .pic img{aspect-ratio:1.8}
+.detailArt img{object-fit:contain;background:var(--paper)}
+.content1 .pic,.content1 .dd,.story,.one .lead>div,.one .attach .dd,.one .spread>div{min-width:0}
+.content1 .section h2,.content1 .type,.one,.popBody,#panel h2,.extraTheme,.choices button,.bar.expanded .tabs>*{overflow-wrap:anywhere}
+.one .story p,.showcase .explain p{white-space:pre-line}
+.bar.expanded{height:auto;min-height:76px;gap:12px}
+.bar.expanded .tabs{flex-wrap:wrap;gap:0 22px;padding:7px 0;min-width:0}
+.bar.expanded .tabs>*{height:auto;min-height:50px;max-width:100%}
+.extraTheme{max-width:200px}
+.extraTheme i{flex:none}
+.choices:has(.extraTheme) #coverPick{margin-left:0}
+.blank{padding:74px 18px;display:flex;gap:14px;flex-direction:column;align-items:center;text-align:center}
+.blank svg{color:var(--red)}.blank p{max-width:490px;color:var(--dim)}
+.boot{max-width:680px;margin:15vh auto;text-align:center}
+.boot a{color:var(--red);text-decoration:underline}
+button.attach{width:100%;justify-content:start;text-align:left;white-space:normal;margin-top:10px}
+.download:hover{background:#f7f8f9}
+.entryTools{display:flex;flex-wrap:wrap;gap:16px 26px;padding-top:20px;margin-top:38px;border-top:1px solid var(--line)}
+.entryTools button,.popActions button:not(.btn),.popBody a{color:var(--red);font-weight:500;min-height:42px}
+.entryTools button:hover,.popActions button:not(.btn):hover,.accountList button:hover{color:#902817;text-decoration:underline}
+.entryTools #delete{margin-left:auto}
+.detailArt{overflow:hidden}
+.detailArt:has(svg[viewBox="0 0 156 110"]){border:1px solid var(--line)}
+#panel{width:min(490px,94vw);border:0;border-radius:12px;background:white;color:var(--ink);padding:0;margin:auto;max-height:90dvh;overscroll-behavior:contain}
+#panel::backdrop{background:#0a1a2c98}
+.popTitle{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:16px 20px 12px 26px;border-bottom:1px solid var(--line)}
+.popTitle button{flex:none;width:40px;height:40px}
+.popTitle h2{font-size:24px}
+.popBody{padding:20px 26px 26px}
+.popBody p{margin-bottom:15px;line-height:1.5}
+.popBody p:last-child{margin:0}
+.popBody h3{font-size:18px;margin-bottom:5px}
+.popBody ul{margin:0;padding-left:18px}
+.popBody li+li{margin-top:10px}
+.popActions{display:flex;gap:8px 16px;margin-top:18px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.popFull{width:100%}
+.shareHint{padding:14px;background:#f1f4f5;border-radius:6px;color:#37444c;font-size:15px;margin-bottom:16px}
+#shareUrl{padding:10px;border:1px solid #b3bec2;border-radius:6px;width:100%}
+.accountList{margin-bottom:16px}
+.accountList button{display:flex;justify-content:start;gap:14px;width:100%;min-height:47px;padding:9px 0;text-align:left;border-bottom:1px solid var(--line)}
+.accountList button svg:last-child{margin-left:auto}
+.login .input input{background:none;padding:0;width:100%;min-width:0;border:none;color:var(--ink)}
+.login .btn,.login .more{width:100%}
+.login .input{gap:8px}
+#passwordNotice{background:#fff3ec;color:#532e23;border-bottom:1px solid #f0d4c8}
+#passwordNotice .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding-block:12px}
+#passwordNotice .ic{color:#ad3925}
+#passwordNotice p{line-height:1.45}
+#setPassword{color:#a5311c;border-color:#cc7664;min-height:42px;white-space:normal}
+#setPassword:hover{background:#ffe7dc}
+@media(max-width:660px){
+ #passwordNotice .wrap{grid-template-columns:auto 1fr;gap:8px 12px;padding-block:14px}
+ #passwordNotice .ic{align-self:start;margin-top:2px}
+ #setPassword{grid-column:2;justify-self:start}
+}
+@media print{#passwordNotice{display:none}}
+#passwordForm{display:grid;gap:7px}
+#passwordForm label{font-size:15px;font-weight:600}
+#passwordForm label:not(:first-child){margin-top:9px}
+#passwordForm input{border:1px solid #bbc5ca;border-radius:6px;min-height:44px;background:white;color:var(--ink);padding:8px 12px;width:100%;min-width:0}
+#passwordForm small{color:var(--dim);font-size:14px}
+#passwordForm .popActions{margin-top:14px}
+#passwordForm .btn{height:auto;min-height:44px;white-space:normal}
+#passwordError,#loginError{color:#aa351f;margin:10px 0}
+#passwordForm button:disabled,.login button:disabled{cursor:progress;opacity:.7}
+@media(max-width:380px){#passwordForm .popActions{align-items:stretch;flex-direction:column-reverse}}
+@keyframes ccuPan{from{transform:scale(1.065) translateX(-2.5%)}to{transform:scale(1.065) translateX(2.5%)}}
+@keyframes ccuSnow{to{background-position:0 270px,0 210px,0 326px}}
+@media(prefers-reduced-motion:no-preference){
+ .sky.slowPan img{animation:ccuPan 16s ease-in-out infinite alternate}
+ .sky.lightSnow:before{content:"";position:absolute;inset:0;z-index:1;background-image:radial-gradient(circle at 20px 26px,#ffffffe6 1.6px,transparent 2.7px),radial-gradient(circle at 54px 38px,#ffffffb0 1px,transparent 2px),radial-gradient(circle at 40px 103px,#ffffffa1 2px,transparent 3px);background-size:113px 135px,87px 105px,170px 163px;animation:ccuSnow 13s linear infinite}
+ #panel[open]{animation:enter .18s ease-out}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.accessible{filter:contrast(1.12)}
+.accessible body{font-size:19px}
+.accessible :is(.top,.top .meta,.lang,small,p,.btn,.student-about p,.skills span,.nav,.name .by,.proof small,.other small){font-size:max(16px,1em)}
+.accessible .top .wrap,.accessible header .wrap{height:auto;min-height:48px;padding-block:10px;flex-wrap:wrap;row-gap:10px}
+.accessible :is(.by,.dd,small,p){line-height:1.55}
+.accessible :is(.btn,.bar .tabs,.entryTools,.popActions){white-space:normal;flex-wrap:wrap}
+.accessible .bar{height:auto;min-height:80px;gap:14px}
+.accessible .tabs>*{min-height:48px;height:auto}
+.accessible .sky{animation:none}
+.accessible .sky *{animation:none!important;transition:none!important}
+@media(max-width:900px){.accessible .top i,.accessible .top a,.accessible header .who{display:none}.accessible .bar{align-items:stretch;flex-direction:column-reverse;padding-block:14px}}
+@media(max-width:745px){
+ .bar.expanded .tabs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px 8px}
+ .entryTools{gap:0 15px}.entryTools #delete{margin-left:0}
+ .entryTools button{min-height:44px}
+ .one .lead{flex-wrap:wrap}
+ .popTitle{padding:12px 12px 10px 18px}.popTitle h2{font-size:21px}.popBody{padding:16px 18px 20px}
+ .popActions{justify-content:space-between}
+ .popActions .btn{padding-inline:13px}
+}
+@media print{
+ @page{margin:9mm;size:A4 portrait}
+ .review,.top,header .meta,#toast,dialog,footer,.tools2,.bar,.below,.other>.ic,.proof>.ic{display:none!important}
+ body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #profile{zoom:.81;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .showcase,.other,.proof,.student-about,.land{break-inside:avoid}
+}
+
+@media screen {
+ /* Keep short views flush with the viewport without pinning the footer over content. */
+ #profile:has(>footer){display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+ #profile:has(>footer)>*{flex-shrink:0;min-width:0}
+ #profile>footer{margin-top:auto}
+ #profile>.auth{flex-grow:1}
+ #profile>div:has(>.mf.stage){flex-grow:1;display:flex;flex-direction:column}
+ #profile>div>.mf.stage{flex:1 0 auto}
+ #panel .popTitle h2{min-width:0;overflow-wrap:anywhere}
+}

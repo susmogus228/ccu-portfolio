@@ -1,0 +1,97 @@
+/* Sign-in shares the illustrated skyline, typography and accent of the profile. */
+.gate{position:relative;isolation:isolate;display:grid;flex:1 0 auto;background:#15283f}
+.gate-sky{position:absolute;inset:0;overflow:hidden;background:#14263c;z-index:-1;pointer-events:none}
+.gate-sky>.art{width:100%;height:100%;position:absolute;inset:0;transform:scaleX(-1)}
+.gate-sky:after{content:"";position:absolute;inset:0;background:linear-gradient(170deg,#11253bd4,#11253b7d 35%,transparent 58%),linear-gradient(0deg,#10213462,transparent 16%)}
+.gate-layout{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(390px,36vw,449px);align-items:center;column-gap:6%;min-height:clamp(602px,37vw,820px);padding-block:clamp(30px,5.2vh,66px)}
+.gate-story{position:relative;align-self:start;margin-top:clamp(27px,5.2vh,75px);color:white;text-shadow:0 1px 8px #10203635}
+.gate-story h1{font-size:clamp(46px,4.18vw,62px);letter-spacing:-.043em;line-height:1.07;font-weight:700;text-wrap:balance}
+.gate-story h1:before{content:"";display:block;width:58px;height:4px;margin-bottom:21px;background:#ff8867}
+.gate-story p{font-size:clamp(17px,1.4vw,20px);max-width:515px;margin-top:18px;line-height:1.5;color:#f5f7fb;text-wrap:pretty}
+.gate-form.login{min-width:0;margin:0;padding:clamp(25px,2.5vw,38px) clamp(28px,2.75vw,40px) 22px;border-radius:14px;border:0;box-shadow:0 16px 48px #05182c35;color:#19293a}
+.gate-form.login h2{font-size:clamp(27px,2.2vw,31px);line-height:1.15;letter-spacing:-.032em;margin:0 0 14px}
+.gate-tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #dce1e5;position:relative}
+.gate-tabs:after{content:"";position:absolute;bottom:-1px;height:3px;width:50%;border-radius:3px 3px 0 0;background:var(--accent);left:0;pointer-events:none}
+.gate-form.is-first .gate-tabs:after{transform:translateX(100%)}
+.gate-tabs button{min-height:45px;font-size:16px;font-weight:500;line-height:1.25;color:#546271;white-space:normal}
+.gate-tabs button[aria-pressed=true],.gate-tabs button:hover{color:#b73a25}
+.gate-tabs button[aria-pressed=true]{font-weight:600}
+#gateInfo{font-size:15px;line-height:1.47;color:#536171;margin:18px 0 22px}
+.gate-form .field{margin:0 0 18px}
+.gate-form label{font-size:15px;line-height:1.25;font-weight:500;margin-bottom:8px}
+.gate-form.login .input{color:#566577;border:1px solid #c6ced4;border-radius:7px;min-height:48px;gap:10px;padding:0 0 0 14px}
+.gate-form.login .input>span{flex:none}
+.gate-form.login .input input{height:46px;font-size:16px;outline:none}
+.gate-form.login .input input::placeholder{color:#6b7784;opacity:1}
+.gate-form.login #user{padding-right:12px}
+.gate-form .input button{width:44px;height:46px;flex:none;display:grid;place-items:center;border-radius:6px}
+.gate-form .input button:hover{background:#f3f6f8}
+.gate-form.login .input:focus-within{border-color:#466987;box-shadow:0 0 0 3px #44688726}
+.gate-form.login .input:focus-within .ic{color:#294e71}
+#loginError{font-size:15px;line-height:1.42;overflow-wrap:anywhere}
+.gate-form.login .btn{min-height:49px;margin-top:25px;white-space:normal;gap:11px}
+.gate-form.login .btn:hover:not(:disabled){background:#a93423}
+.gate-form.login .more{min-height:44px;margin:10px 0 0;white-space:normal}
+.gate-form.login .more:hover{text-decoration:underline;text-underline-offset:3px}
+.gate :is(button,a):focus-visible{outline:3px solid #2b6f9b;outline-offset:2px}
+.f-signin header .meta:hover{text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+ .gate-tabs:after{transition:transform .22s ease}
+ .gate .input,.gate .btn{transition:background-color .18s,border-color .18s,box-shadow .18s}
+ .gate .btn svg{transition:transform .18s}
+ .gate .btn:hover:not(:disabled) svg{transform:translateX(2px)}
+}
+@media(max-width:1040px) and (min-width:780px){
+ .gate-layout{grid-template-columns:minmax(0,1fr) minmax(358px,43%);column-gap:4%}
+ .gate-story h1{font-size:clamp(38px,4.55vw,46px)}
+ .gate-story p{font-size:17px}
+ .gate-story{margin-top:24px}
+}
+@media(min-width:780px) and (max-height:840px){
+ .gate-layout{padding-block:22px;min-height:max(532px,calc(100dvh - 218px))}
+ .gate-story{margin-top:32px}
+ .gate-form.login{padding-block:22px 10px}
+ .gate-form.login h2{font-size:26px;margin-bottom:8px}
+ .gate-tabs button{min-height:42px}
+ .gate-form .field{margin-bottom:12px}
+ .gate-form label{margin-bottom:5px}
+ #gateInfo{margin:12px 0 15px}
+ .gate-form.login .btn{margin-top:16px;min-height:46px}
+ .gate-form.login .more{margin-top:4px}
+}
+@media(max-width:779px){
+ .gate{background:#f3f5f6;--scene:clamp(236px,49vw,320px);display:block;padding-bottom:32px}
+ .gate-sky{height:var(--scene);bottom:auto}
+ .gate-sky:after{background:linear-gradient(180deg,#11253bba,transparent 68%)}
+ .gate-layout{display:block;width:min(92%,490px);min-height:0;padding:0}
+ .gate-story{height:calc(var(--scene) - 32px);margin:0;padding-top:27px}
+ .gate-story h1{font-size:clamp(29px,6.8vw,41px);letter-spacing:-.035em}
+ .gate-story h1:before{height:3px;width:38px;margin-bottom:12px}
+ .gate-story p{display:none}
+ .gate-form.login{position:relative;box-shadow:0 4px 18px #15283f11;border:1px solid #192d3f17;border-radius:12px;padding:25px 26px 14px}
+ .gate-form.login h2{font-size:25px;margin-bottom:9px}
+ .gate-form.login .btn{margin-top:20px}
+ #gateInfo{margin:15px 0 18px}
+}
+@media(max-width:480px){
+ .gate{padding-bottom:22px;--scene:clamp(207px,55vw,245px)}
+ .gate-form.login{padding:21px 20px 11px}
+ .gate-form.login h2{font-size:23px}
+ .gate-form .field{margin-bottom:15px}
+ .gate-form.login .input{gap:8px;padding-left:11px}
+ .gate-form.login .more{margin:7px 0 0}
+ .gate-story{padding-top:20px}
+ .gate-story h1{font-size:clamp(27px,7.35vw,34px)}
+ .gate-story h1:before{margin-bottom:10px}
+ #gateInfo,.gate-form label{font-size:14px}
+ .gate-tabs button{font-size:15px;min-height:42px}
+}
+@media(max-width:365px){
+ .gate-form.login{padding-inline:16px}
+ .gate-form.login .input>span{display:none}
+ .gate-form.login .input{gap:3px}
+}
+.accessible .gate-sky *{animation:none!important}
+.accessible .gate-form :is(label,button,#gateInfo,input){font-size:18px}
+.accessible .gate-form .input{border-color:#414b53}
+@media(forced-colors:active){.gate-form.login .input:focus-within{outline:2px solid Highlight}.gate-tabs button[aria-pressed=true]{text-decoration:underline}}

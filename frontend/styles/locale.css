@@ -1,0 +1,50 @@
+
+/* Keep the approved Russian layout untouched. */
+html:is(:lang(kk),:lang(en)) .brand strong{overflow-wrap:anywhere}
+html:is(:lang(kk),:lang(en)) :is(.edNav,.edLine,.adjust,.edActions,.pictureRow,.photoButtons,.tabs,.modes) button{
+  white-space:normal;overflow-wrap:anywhere;min-inline-size:0;
+}
+html:is(:lang(kk),:lang(en)) :is(.tools2,.edLine,.pictureCaption,.photoButtons,.adjust,.bar,.tabs,.brand){min-inline-size:0}
+html:is(:lang(kk),:lang(en)) .tabs :is(b,span){line-height:1.2;overflow-wrap:anywhere}
+html:is(:lang(kk),:lang(en)) :is(.btn,.tools2 button,.edActions button){white-space:normal}
+html:is(:lang(kk),:lang(en)) #editor .edNav button{block-size:auto;min-block-size:44px}
+html:is(:lang(kk),:lang(en)) #editor .adjust label{flex-wrap:wrap}
+html:is(:lang(kk),:lang(en)) #editor .adjust button{white-space:nowrap}
+@media(max-width:1100px) {
+ html:lang(kk) .nav{gap:16px;margin-inline:4% 18px}
+ html:lang(kk) .bar .tabs{column-gap:15px}
+}
+@media(max-width:745px) {
+ html:is(:lang(kk),:lang(en)) #editor .edNav{gap:15px}
+ html:is(:lang(kk),:lang(en)) #editor .adjust input{max-inline-size:100%}
+ html:is(:lang(kk),:lang(en)) #editor .edLine{flex-wrap:wrap;gap:6px}
+}
+@media(max-width:560px) {
+ html:is(:lang(kk),:lang(en)) .land .tools2 .btn{padding-inline:8px;min-inline-size:0}
+ html:is(:lang(kk),:lang(en)) .land .tools2 .square{flex-shrink:0}
+ html:is(:lang(kk),:lang(en)) .brand{font-size:14px}
+ html:is(:lang(kk),:lang(en)) #editor #tags button{min-block-size:36px}
+}
+@media(max-width:375px) {
+ html:lang(kk) .land .tools2 .btn{font-size:13px;gap:5px}
+ html:lang(kk) .tabs :is(b,span){font-size:13px}
+ html:lang(kk) .top .meta{font-size:11px}
+ html:lang(kk) .brand{font-size:13px}
+ html:is(:lang(kk),:lang(en)) #editor .edLine .modes button{font-size:12px;padding-inline:6px}
+}
+
+/* The directory allows long surnames and group identifiers without spaces. */
+.land .wrap > :last-child{min-inline-size:0}
+.land .name{overflow-wrap:anywhere}
+
+/* Keep profile actions reachable even with a long first name. */
+header .who{min-inline-size:0;max-inline-size:clamp(135px,15vw,225px)}
+header .who > [data-user]{min-inline-size:0;padding-inline:1px;margin-inline:-1px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+html:is(:lang(kk),:lang(en)) :is(.ca-tabs button,.ca-settings label,.directory .title .btn,.dir-filters label,.dir-tabs button){white-space:normal;overflow-wrap:anywhere;min-inline-size:0}
+
+
+/* Keep longer full names on the dark, readable side of the landscape. */
+@media(min-width:561px){
+ .land .name h1{max-inline-size:min(19ch,42vw);text-wrap:balance}
+}
+

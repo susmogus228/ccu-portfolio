@@ -1,0 +1,4 @@
+# Local fallback for the Docker VMM backend on Windows. The loopback relay owns the host port.
+services:
+  web:
+    ports: !reset []

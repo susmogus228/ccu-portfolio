@@ -1,0 +1,78 @@
+.mf { min-height: 68vh; overflow-wrap: anywhere; }
+.mf .wrap, .mf .create > *, .mf .field, .mf .caption, .mf .private .dd {min-width: 0}
+.mf button {touch-action: manipulation}
+.mf button:hover:is(.return,.more,#mf-expand,.attach .dd) {text-decoration: underline; text-underline-offset: 3px}
+.mf :is(input,button,textarea,select):focus-visible, .mf .private:focus-within {outline: 3px solid #2276be; outline-offset: 2px}
+.mf .types button {min-width: 0; white-space: normal; line-height: 1.45}
+.mf .types button[aria-pressed="true"], .mf .types button:hover {background: var(--soft);color:#b5351f;border-color:var(--accent)}
+.mf .mf-current {display:flex;gap:8px;align-items:center;font-weight:500;color:var(--red);margin-bottom:20px}
+.mf .mf-other {margin: -8px 0 22px}
+.mf .mf-other span {display:block;margin-bottom:7px}
+.mf .mf-other select {font-weight:400}
+.mf .mf-label {display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 7px;font-size:15px;font-weight:500}
+.mf .mf-label label {margin:0}
+.mf .input {display:block;width:100%;min-width:0;max-width:100%;font-family:inherit;color:inherit}
+.mf .input:focus-visible {border-color:#286589}
+.mf .input::placeholder {color:#647078;opacity:1}
+.mf input[type=date] {appearance:none;height:46px}
+.mf input[type=date]::-webkit-date-and-time-value{text-align:left}
+.mf input[type=date]::-webkit-calendar-picker-indicator {cursor:pointer;opacity:.65}
+.mf select.input {cursor:pointer;text-overflow:ellipsis}
+.mf textarea.input {min-height:94px;resize:vertical}
+.mf #mf-expand {gap:4px;color:var(--red);font-size:14px;min-height:0;line-height:1.4}
+.mf #mf-expand[aria-expanded=true] svg {transform:rotate(180deg)}
+.mf .mf-files + .mf-files, .mf .mf-files + .field {margin-top:19px}
+.mf .mf-list .attach + .attach {margin-top:8px}
+.mf .mf-pick {width:auto;max-width:100%;text-align:left}
+.mf .mf-pick.mf-empty {display:flex;justify-content:flex-start;gap:12px;min-height:66px;width:100%;padding:11px 14px;color:#b5351f;border:1px dashed #91a0a7;border-radius:6px;font-size:15px;font-weight:500}
+.mf .mf-pick.mf-empty:hover {border-color:var(--red);background:#fff9f7}
+.mf .mf-pick small {display:block;font-size:13px;font-weight:400}
+.mf .attach .dd {overflow-wrap:anywhere;align-items:flex-start;text-align:left}
+.mf .mf-delete {flex-shrink:0;min-width:38px;min-height:38px;margin:-8px -10px;border-radius:6px}
+.mf .mf-delete:hover {background:var(--soft);color:var(--red)}
+.mf .private {position:relative;color:inherit;font-weight:400;cursor:pointer}
+.mf .private:hover {background:#edf0f1}
+.mf .private > select {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit}
+.mf .private > .ic {margin-left:auto}
+.mf .private .dd {overflow-wrap:anywhere}
+.mf .btn:not(.outline):hover {background:#ac3623}
+.mf .btn.outline:hover {border-color:#808b91}
+.mf .save button {min-width:0;max-width:100%;white-space:normal}
+.mf .mf-error {margin:0 0 16px;padding:10px 12px;border-radius:6px;background:#fff0eb;color:#922d19;font-size:15px}
+.mf [aria-invalid="true"] {border-color:#ac3521}
+.mf .caption p {white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.mf .caption .ctitle {display:block;overflow-wrap:anywhere}
+.mf .caption .inf {gap:6px;flex-wrap:wrap}
+.mf .planart img {display:block;width:100%;aspect-ratio:1.8;object-fit:cover}
+.mf .mf-cover-actions {display:flex;flex-wrap:wrap;gap:8px 17px;justify-content:center;margin-top:18px}
+.mf .mf-cover-actions button {margin:0}
+@media (min-width:921px) and (min-height:790px) {
+  .mf .example {position:sticky;align-self:start;top:24px}
+}
+@media (max-width:920px) {
+  .mf .create {grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:920px) and (min-width:746px) {
+  .mf .planart img {border-radius:6px}
+}
+@media (max-width:745px) {
+  .mf .input {font-size:15px}
+  .mf input[type=date] {height:45px}
+  .mf .mf-label {gap:6px}
+  .mf .mf-pick.more {margin-top:9px;min-height:30px}
+  .mf .mf-cover-actions button {min-height:36px}
+  .mf .mf-cover-actions {margin-top:6px}
+  .mf .mf-cover-actions button {margin:0}
+  .mf .private {min-height:62px}
+  .mf .mf-other {margin-top:-2px}
+  .mf .types button {padding-inline:2px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .mf :is(button,.input,.private) {transition:background-color .14s ease-out,border-color .14s ease-out,color .14s ease-out}
+  .mf #mf-expand svg {transition: transform .15s ease-out}
+}
+
+.mf :is(.field,.mf-files) .mf-error {margin:8px 0 0}
+@supports(-webkit-touch-callout:none) {
+  .mf .input {font-size:16px}
+}

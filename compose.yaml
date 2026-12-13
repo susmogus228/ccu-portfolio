@@ -1,0 +1,60 @@
+name: ccu-portfolio
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: portfolio
+      POSTGRES_USER: portfolio
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/start.py}
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U portfolio -d portfolio"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  setup:
+    build: .
+    image: ${COMPOSE_PROJECT_NAME}-web
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_USER: portfolio
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/start.py}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/start.py}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Run scripts/start.py}
+    command: ["python", "manage.py", "prepare_db"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  web:
+    image: ${COMPOSE_PROJECT_NAME}-web
+    pull_policy: never
+    restart: unless-stopped
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    environment:
+      DB_USER: ccu_web
+      DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/start.py}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Run scripts/start.py}
+      CCU_INSTANCE: ${CCU_PORT:-4173}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-127.0.0.1,localhost}
+      HTTPS_ONLY: ${HTTPS_ONLY:-0}
+    ports:
+      - "127.0.0.1:${CCU_PORT:-4173}:8000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 18
+volumes:
+  pgdata:

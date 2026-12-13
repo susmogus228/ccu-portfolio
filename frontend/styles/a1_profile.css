@@ -1,0 +1,11 @@
+.student-about{background:#f7f8f8;border-bottom:1px solid #e4e7e8}
+.student-about .wrap{display:grid;grid-template-columns:1.18fr 1fr;gap:39px;align-items:stretch;padding:24px 0 25px}
+.student-about h2{font-size:20px;line-height:23px;letter-spacing:-.4px;margin-bottom:9px;font-weight:600}
+.student-about p{font-size:15px;color:#454f55;line-height:22px;margin:0;max-width:600px;text-wrap:pretty}
+.abilities{border-left:1px solid #d6dcdf;padding-left:36px}
+.student-about .skills{gap:8px;margin:11px 0 0}
+.student-about .skills span{display:block;font-size:14px;font-weight:500;line-height:20px;background:#e9edee;color:#36444a;border-radius:5px;padding:6px 12px}
+@media(max-width:1210px){.student-about .wrap{gap:22px;grid-template-columns:1.1fr 1fr}.abilities{padding-left:24px}.student-about .skills span{padding:6px 10px}}
+@media(max-width:930px){.student-about .wrap{grid-template-columns:1.3fr 1fr;gap:20px;padding-block:20px}.abilities{padding-left:20px}.student-about .skills{gap:6px}}
+@media(max-width:745px){.student-about .wrap{display:flex;flex-direction:column;gap:15px;padding:18px 0 19px}.student-about p{max-width:none;line-height:21px}.abilities{border-left:0;padding-left:0}.student-about h2{font-size:18px;line-height:21px;margin-bottom:6px}.student-about .skills{margin:8px 0 0;gap:6px}.student-about .skills span{padding:5px 9px;font-size:13px;line-height:18px}}
+@media(max-width:380px){.student-about .skills span{padding:5px 8px}}

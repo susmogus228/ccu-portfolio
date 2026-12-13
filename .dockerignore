@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+**/__pycache__
+**/*.pyc
+**/node_modules
+**/.env*
