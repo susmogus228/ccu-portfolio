@@ -1,6 +1,6 @@
 # CCU Portfolio · Портфолио студента
 
-[![CCU Portfolio. Профиль и главный проект студента](docs/cover.png)](docs/gallery.md)
+[![CCU Portfolio. Папка с тремя студенческими проектами на фоне Алматы](docs/ccu-portfolio-banner.png)](docs/gallery.md)
 
 [Галерея из 79 снимков](docs/gallery.md) · [Вход](docs/gallery/access.md) · [Студент](docs/gallery/student.md) · [Гость](docs/gallery/guest.md) · [Админка](docs/gallery/admin.md)
 

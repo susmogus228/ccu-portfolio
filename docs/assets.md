@@ -1,5 +1,7 @@
 # Материалы фронтенда
 
+[Обложку для GitHub](ccu-portfolio-banner.png) создали в ImageGen по мотивам [профиля студентки](cover.png). На трёх карточках показаны работы из демоверсии — путеводитель Qala, библиотека Kitap и атлас звёздного неба Orbit. [Галерея](gallery.md) содержит снимки работающего приложения.
+
 - Эмблема загружена с [публичного сайта колледжа](https://ccu.edu.kz/wp-content/uploads/2021/04/cropped-logo-1.png) для университетского учебного проекта. Подтверждение права на отдельную публичную публикацию эмблемы не получено.
 - Локальные начертания [Fira Sans](https://github.com/google/fonts/tree/main/ofl/firasans) распространяются вместе с [SIL Open Font License](../frontend/assets/OFL.txt).
 - Векторные значки [Lucide](https://lucide.dev/) включены в `frontend/js/art.js`. [Текст лицензии](../frontend/assets/Lucide.txt).
